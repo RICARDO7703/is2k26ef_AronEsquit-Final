@@ -12,6 +12,11 @@ using Capa_Controlador_Seguridad;
 using System.Drawing.Imaging;
 
 
+//Aron Esquit 28/5/2026
+using Capa_Vista_Reporteador;
+using Capa_Vista_Seguridad;
+
+
 namespace Capa_Vista_Logista
 {
     public partial class Frm_MDI : Form
@@ -28,6 +33,7 @@ namespace Capa_Vista_Logista
             Ayudas,
             Seguridad
         }
+
 
         private Dictionary<MenuOpciones, ToolStripMenuItem> menuItems;
 
@@ -167,6 +173,64 @@ namespace Capa_Vista_Logista
             Frm_LOGIN login = new Frm_LOGIN();
             login.ShowDialog();
             this.Close();
+        }
+
+        private void herramientasToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Capa_Vista_Reporteador.Frm_Reportes r = new Capa_Vista_Reporteador.Frm_Reportes();
+            r.MdiParent = this;
+            r.Show();
+        }
+
+        private void bitcoraToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Capa_Vista_Seguridad.Frm_Bitacora b = new Capa_Vista_Seguridad.Frm_Bitacora();
+            b.MdiParent = this;
+            b.Show();
+        }
+
+        private void cambiarContraseñaToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            InitializeComponent();
+            Capa_Vista_Seguridad.Frm_Recuperar_Contrasena c = new Capa_Vista_Seguridad.Frm_Recuperar_Contrasena();
+            c.MdiParent = this;
+            c.Show();
+        }
+
+        private void crearUsuarioToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Capa_Vista_Seguridad.Frm_Usuario u = new Capa_Vista_Seguridad.Frm_Usuario();
+            u.MdiParent = this;
+            u.Show();
+        }
+
+        private void mantenimientosAplicacionesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Capa_Vista_Seguridad.FrmAplicacion a = new Capa_Vista_Seguridad.FrmAplicacion();
+            a.MdiParent = this;
+            a.Show();
+        }
+
+        private void asignaciónDePermisosAplicaciónUsuarioToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Capa_Vista_Seguridad.Frm_asignacion_aplicacion_usuario p = new Capa_Vista_Seguridad.Frm_asignacion_aplicacion_usuario();
+            p.MdiParent = this;
+            p.Show();
+        }
+
+        private void carrerasToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Capa_Vista_Carreras.Frm_Carreras mantenimiento = new Capa_Vista_Carreras.Frm_Carreras();
+            mantenimiento.MdiParent = this;
+            mantenimiento.Show();
+        }
+
+        private void carrerasToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            Capa_Vista_Carreras.Frm_Carreras mantenimiento = new Capa_Vista_Carreras.Frm_Carreras();
+            mantenimiento.MdiParent = this;
+            mantenimiento.Show();
+
         }
     }
 }
