@@ -143,9 +143,7 @@ namespace Capa_Vista_Seguridad
         // 0901-20-4620 Ruben Armando Lopez Luch
         private void Btn_Regresar_Click(object sender, EventArgs e)
         {
-            Frm_Login login = new Frm_Login();
-            login.Show();
-            this.Hide();
+            this.Close();
         }
 
         // Panel superior

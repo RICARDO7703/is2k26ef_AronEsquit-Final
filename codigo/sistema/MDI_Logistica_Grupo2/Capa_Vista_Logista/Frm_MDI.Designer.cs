@@ -41,6 +41,14 @@
             this.seguridadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.statusStrip = new System.Windows.Forms.StatusStrip();
             this.toolStripStatusLabel = new System.Windows.Forms.ToolStripStatusLabel();
+            this.label2 = new System.Windows.Forms.Label();
+            this.bitcoraToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.cambiarContraseñaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.crearUsuarioToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.mantenimientosAplicacionesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.asignaciónDePermisosAplicaciónUsuarioToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.carrerasToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.carrerasToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.Pnl_Superior.SuspendLayout();
             this.menuStrip1.SuspendLayout();
             this.statusStrip.SuspendLayout();
@@ -49,6 +57,7 @@
             // Pnl_Superior
             // 
             this.Pnl_Superior.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(73)))), ((int)(((byte)(142)))), ((int)(((byte)(181)))));
+            this.Pnl_Superior.Controls.Add(this.label2);
             this.Pnl_Superior.Controls.Add(this.label1);
             this.Pnl_Superior.Dock = System.Windows.Forms.DockStyle.Top;
             this.Pnl_Superior.Location = new System.Drawing.Point(0, 0);
@@ -80,7 +89,8 @@
             this.procesosToolStripMenuItem,
             this.herramientasToolStripMenuItem,
             this.asignacionesToolStripMenuItem,
-            this.seguridadToolStripMenuItem});
+            this.seguridadToolStripMenuItem,
+            this.carrerasToolStripMenuItem1});
             this.menuStrip1.Location = new System.Drawing.Point(0, 73);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Padding = new System.Windows.Forms.Padding(8, 2, 8, 2);
@@ -107,6 +117,8 @@
             // 
             // catálogosToolStripMenuItem
             // 
+            this.catálogosToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.carrerasToolStripMenuItem});
             this.catálogosToolStripMenuItem.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.catálogosToolStripMenuItem.Name = "catálogosToolStripMenuItem";
             this.catálogosToolStripMenuItem.Size = new System.Drawing.Size(98, 24);
@@ -125,6 +137,7 @@
             this.herramientasToolStripMenuItem.Name = "herramientasToolStripMenuItem";
             this.herramientasToolStripMenuItem.Size = new System.Drawing.Size(91, 24);
             this.herramientasToolStripMenuItem.Text = "Reportes";
+            this.herramientasToolStripMenuItem.Click += new System.EventHandler(this.herramientasToolStripMenuItem_Click);
             // 
             // asignacionesToolStripMenuItem
             // 
@@ -135,6 +148,12 @@
             // 
             // seguridadToolStripMenuItem
             // 
+            this.seguridadToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.bitcoraToolStripMenuItem,
+            this.cambiarContraseñaToolStripMenuItem,
+            this.crearUsuarioToolStripMenuItem,
+            this.mantenimientosAplicacionesToolStripMenuItem,
+            this.asignaciónDePermisosAplicaciónUsuarioToolStripMenuItem});
             this.seguridadToolStripMenuItem.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.seguridadToolStripMenuItem.Name = "seguridadToolStripMenuItem";
             this.seguridadToolStripMenuItem.Size = new System.Drawing.Size(98, 24);
@@ -157,6 +176,67 @@
             this.toolStripStatusLabel.Name = "toolStripStatusLabel";
             this.toolStripStatusLabel.Size = new System.Drawing.Size(54, 20);
             this.toolStripStatusLabel.Text = "Estado";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.label2.Location = new System.Drawing.Point(268, 14);
+            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(577, 32);
+            this.label2.TabIndex = 3;
+            this.label2.Text = "Arón Ricardo Esquit Silva 0901-22-13036";
+            // 
+            // bitcoraToolStripMenuItem
+            // 
+            this.bitcoraToolStripMenuItem.Name = "bitcoraToolStripMenuItem";
+            this.bitcoraToolStripMenuItem.Size = new System.Drawing.Size(416, 26);
+            this.bitcoraToolStripMenuItem.Text = "Bitcora";
+            this.bitcoraToolStripMenuItem.Click += new System.EventHandler(this.bitcoraToolStripMenuItem_Click);
+            // 
+            // cambiarContraseñaToolStripMenuItem
+            // 
+            this.cambiarContraseñaToolStripMenuItem.Name = "cambiarContraseñaToolStripMenuItem";
+            this.cambiarContraseñaToolStripMenuItem.Size = new System.Drawing.Size(416, 26);
+            this.cambiarContraseñaToolStripMenuItem.Text = "Cambiar Contraseña";
+            this.cambiarContraseñaToolStripMenuItem.Click += new System.EventHandler(this.cambiarContraseñaToolStripMenuItem_Click);
+            // 
+            // crearUsuarioToolStripMenuItem
+            // 
+            this.crearUsuarioToolStripMenuItem.Name = "crearUsuarioToolStripMenuItem";
+            this.crearUsuarioToolStripMenuItem.Size = new System.Drawing.Size(416, 26);
+            this.crearUsuarioToolStripMenuItem.Text = "Crear usuario";
+            this.crearUsuarioToolStripMenuItem.Click += new System.EventHandler(this.crearUsuarioToolStripMenuItem_Click);
+            // 
+            // mantenimientosAplicacionesToolStripMenuItem
+            // 
+            this.mantenimientosAplicacionesToolStripMenuItem.Name = "mantenimientosAplicacionesToolStripMenuItem";
+            this.mantenimientosAplicacionesToolStripMenuItem.Size = new System.Drawing.Size(416, 26);
+            this.mantenimientosAplicacionesToolStripMenuItem.Text = "Mantenimientos Aplicaciones";
+            this.mantenimientosAplicacionesToolStripMenuItem.Click += new System.EventHandler(this.mantenimientosAplicacionesToolStripMenuItem_Click);
+            // 
+            // asignaciónDePermisosAplicaciónUsuarioToolStripMenuItem
+            // 
+            this.asignaciónDePermisosAplicaciónUsuarioToolStripMenuItem.Name = "asignaciónDePermisosAplicaciónUsuarioToolStripMenuItem";
+            this.asignaciónDePermisosAplicaciónUsuarioToolStripMenuItem.Size = new System.Drawing.Size(416, 26);
+            this.asignaciónDePermisosAplicaciónUsuarioToolStripMenuItem.Text = "Asignación de permisos Aplicación Usuario";
+            this.asignaciónDePermisosAplicaciónUsuarioToolStripMenuItem.Click += new System.EventHandler(this.asignaciónDePermisosAplicaciónUsuarioToolStripMenuItem_Click);
+            // 
+            // carrerasToolStripMenuItem
+            // 
+            this.carrerasToolStripMenuItem.Name = "carrerasToolStripMenuItem";
+            this.carrerasToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.carrerasToolStripMenuItem.Text = "Carreras";
+            this.carrerasToolStripMenuItem.Click += new System.EventHandler(this.carrerasToolStripMenuItem_Click);
+            // 
+            // carrerasToolStripMenuItem1
+            // 
+            this.carrerasToolStripMenuItem1.Name = "carrerasToolStripMenuItem1";
+            this.carrerasToolStripMenuItem1.Size = new System.Drawing.Size(77, 24);
+            this.carrerasToolStripMenuItem1.Text = "Carreras";
+            this.carrerasToolStripMenuItem1.Click += new System.EventHandler(this.carrerasToolStripMenuItem1_Click);
             // 
             // Frm_MDI
             // 
@@ -202,5 +282,13 @@
         private System.Windows.Forms.ToolStripMenuItem entregaDeCompraToolStripMenuItem;
         private System.Windows.Forms.StatusStrip statusStrip;
         private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.ToolStripMenuItem bitcoraToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem cambiarContraseñaToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem crearUsuarioToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem mantenimientosAplicacionesToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem asignaciónDePermisosAplicaciónUsuarioToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem carrerasToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem carrerasToolStripMenuItem1;
     }
 }
